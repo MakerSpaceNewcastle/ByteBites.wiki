@@ -5,6 +5,10 @@ Hi, and welcome to ByteBites!
 The aim of this project is to document some of the technical details of how the vending machine works  and how we have modified it to suite Makerspace better.
 
 It is a Polyvend 491 machine (also seems to have lots of similarity with the Crane series)
+Purchased cheaply from ebay because of 2 faults: 
+
+* dead membrane keypad, corroded, replaced
+* coin mech not working - misconfigured, fixed by updating config.
 
 Capacity: Three spiral-vend shelves + 2 x 3-refridgerated can dispensers.
 
@@ -18,7 +22,7 @@ Capacity: Three spiral-vend shelves + 2 x 3-refridgerated can dispensers.
 NB: Due to the way it's set up, it won't vend the last can of any type... If there's only one can left, it will display "Make another selection" and refuse to sell it to you (Why???)
 
 Coin mech - Cashflow 690 Series MDB compliant coin mech. (now wired via controller's MDB interface)
-Main controller board: Crane, firmware version 60.05
+Main controller board: Crane, firmware version 160.05
 
 
 Current issues: 
