@@ -17,3 +17,9 @@ Capacity: Three spiral-vend shelves + 2 x 3-chilled can dispensers.
 
 Existing coin mech - Cashflow 690 Series MDB compliant coin mech. (now wired via controller's MDB interface)
 
+Current issues: 
+
+* Need to add an RFID solution - either interfacing to the Makerspace control system (eg like Nottinghack's efforts)
+* Need to implement some form of IR beam system to tell if an item has been vended, as that is lacking!
+* Might end up replacing the entire control board (which is an old M68k based system). That said, it DOES support MDB making it extensible to card readers etc.
+
