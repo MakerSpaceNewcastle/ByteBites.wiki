@@ -13,4 +13,4 @@ Pinout as follows: (pin 1 at bottom, as per silkscreen)
 
 This can be connected to an MDB slave, and the device needs to be enabled in the vending menu system (eg card reader, bill counter, coinmech)
 
-![MDB pinout](https://www.cable-tester.com/mdb-connector-pin-out/)
+![MDB pinout](https://www.cable-tester.com/mdb-connector-pin-out)
